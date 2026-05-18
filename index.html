@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/master.css">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel ="stylesheet" href="fontawesome/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Start Setting Box-->
+    <div class="setting_box">
+        <div class="toggle_setting">
+            <i class="fa-solid fa-gear"></i>
+        </div>
+        <div class="setting_container">
+            <div class="option_box">
+                <h4>Main Colors</h4>
+                <ul class="colors_list">
+                    <li class="active" data-color="#ff9800"></li>
+                    <li data-color="#ff0055"></li>
+                    <li data-color="#00d4bf"></li>
+                    <li data-color="#007fb9"></li>
+                    <li data-color="#5bff61"></li>
+                </ul>
+            </div>
+            <div class="option_box">
+                <h4>Random Background</h4>
+                <div class="random-background">
+                    <span class="yes active" data-background="yes">Yes</span>
+                    <span class="no" data-background="no">No</span>
+                </div>
+            </div>
+            <div class="option_box">
+                <h4>Random </h4>
+                <div class="bullets_option">
+                    <span class="yes active" data-display="yes">Yes</span>
+                    <span class="no" data-display="no">No</span>
+                </div>
+            </div>
+        </div>
+        <button class="reset_option">Reset Option</button>
+    </div>
+    <!-- End Setting Box-->
+    <!-- Start Navigation Bullets  -->
+    <div class="nav_bullets">
+        <div class="bullet" data-section=".about_us">
+            <div class="tooltip">About Us</div>
+        </div>
+        <div class="bullet" data-section=".skills">
+            <div class="tooltip">OUR SKILLS</div>
+        </div>
+        <div class="bullet" data-section=".gallery">
+            <div class="tooltip">Our Gallery</div>
+        </div>
+        <div class="bullet" data-section=".timeline">
+            <div class="tooltip">Timeline</div>
+        </div>
+        <div class="bullet" data-section=".features">
+            <div class="tooltip">Our Features</div>
+        </div>
+        <div class="bullet" data-section=".testimonials">
+            <div class="tooltip">Testimonials</div>
+        </div>
+        <div class="bullet" data-section=".contact">
+            <div class="tooltip">Contact Us</div>
+        </div>
+    </div>
+
+    <!-- End Navigation Bullets  -->
+    <!-- Start Landing -->
+    <div class="landing_page">
+        <div class="container">
+            <header>
+                <div class="logo">Special Design</div>
+                <div class="links_container">
+                    <ul class="links">
+                        <li><a class="active" href="#" data-section=".about_us">About</a></li>
+                        <li><a href="#" data-section=".skills">SKILLS</a></li>
+                        <li><a href="#" data-section=".gallery">Gallery</a></li>
+                        <li><a href="#" data-section=".timeline">Timeline</a></li>
+                        <li><a href="#" data-section=".features">Features</a></li>
+                        <li><a href="#" data-section=".testimonials">Testimonials</a></li>
+                    </ul>
+                    <div class="toggle_menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </header>
+        </div>
+        <div class="intro_text">
+            <h1>We Are <span>Creative</span> Agency</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta aspernatur at, non fugiat ipsam optio possimus ullam quia </p>
+        </div>
+        <div class="overlay"></div>
+    </div>
+    <!-- end landing -->
+    <!-- Start About Us-->
+    <div class="about_us" id="about">
+        <div class="container">    
+            <div class="info_box">
+                <h2>About Us</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, eveniet!</p>
+            </div>
+            <div class="image">
+                <img src="imgs/aboutus.jpg">
+            </div>
+        </div>
+    </div>
+    <!-- End About Us-->
+    <!-- Start Our Skils -->
+    <div class="skills" id="skills">
+        <div class="container">
+            <div class="title">
+                <h2>OUR SKILLS</h2>
+                <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+            </div>
+            <div class="skills-content">
+                <div class="box">
+                    <h4>HTML</h4>
+                    <div class="progress">
+                        <span  data-progress="90%"></span>
+                    </div>
+                </div>
+                <div class="box">
+                    <h4>CSS</h4>
+                    <div class="progress">
+                        <span data-progress="90%"></span>
+                    </div>
+                </div>
+                <div class="box">
+                    <h4>JavaScript</h4>
+                    <div class="progress">
+                        <span data-progress="80%"></span>
+                    </div>
+                </div>
+            </div>    
+        </div>
+    </div>
+    <!-- End Our Skils -->
+    <!-- Start Gallery -->
+    <div class="gallery" id="gallery">
+        <div class="container">
+            <h2>Our Gallery</h2>
+            <div class="imgs_box">
+                <img src="imgs/gallery_1.avif" alt="Image 1">
+                <img src="imgs/gallery_2.avif" alt="Image 2">
+                <img src="imgs/gallery_3.avif" alt="Image 3">
+                <img src="imgs/gallery_4.avif" alt="Image 4">
+                <img src="imgs/gallery_5.avif" alt="Image 5">
+                <img src="imgs/gallery_6.avif" alt="Image 6">
+                <img src="imgs/gallery_7.avif" alt="Image 7">
+                <img src="imgs/gallery_8.avif" alt="Image 8">
+                <img src="imgs/gallery_9.avif" alt="Image 9">
+                <img src="imgs/gallery_10.avif" alt="Image 10">
+            </div>
+        </div>
+    </div>
+    <!-- End Gallery -->
+    <!-- Start Timeline -->
+    <div class="timeline">
+        <div class="container">
+            <div class="timeline_content">
+                <div class="year">2024</div>
+                
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="year">2025</div>
+
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="year">2026</div>
+
+                <div class="left">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3>Testing Heading</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate, a. Lorem ipsum dolor sit amet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Timeline -->
+    <!-- Start Features -->
+    <div class="features">
+        <h2>Our Features</h2>
+        <div class="container">
+
+            <div class="feat_box">
+                <img src="imgs/feat_1.png" alt="">
+                <h4>Development</h4>
+                <p>We create professional and modern websites.</p>
+            </div>
+            <div class="feat_box">
+                <img src="imgs/feat_2.png" alt="">
+                <h4>Marketing</h4>
+                <p>Powerful marketing solutions for your business.</p>
+            </div>
+            <div class="feat_box">
+                <img src="imgs/feat_3.png" alt="">
+                <h4>Hosting</h4>
+                <p>Fast and secure hosting services.</p>
+            </div>
+            <div class="feat_box">
+                <img src="imgs/feat_4.png" alt="">
+                <h4>Design</h4>
+                <p>Creative and modern UI/UX designs for all devices.</p>
+            </div>
+            <div class="feat_box">
+                <img src="imgs/feat_5.png" alt="">
+                <h4>Security</h4>
+                <p>Advanced protection and secure systems for your data.</p>
+            </div>
+            <div class="feat_box">
+                <img src="imgs/feat_6.png" alt="">
+                <h4>Analytics</h4>
+                <p>Detailed analytics and reports for better decisions.</p>
+            </div>
+
+
+        </div>
+    </div>
+    <!-- End Features -->
+    <!-- Start testimonials -->
+<!-- Start Testimonials -->
+    <div class="testimonials">
+        <div class="container">
+            <h2>Testimonials</h2>
+            <div class="testimonials_content">
+                <div class="ts_box">
+                    <p>
+                        Amazing work and professional team.
+                        The project was completed perfectly.
+                    </p>
+                    <div class="person_info">
+                        <img src="imgs/avatar_1.png" alt="">
+                        <div class="text">
+                            <h4>Mohamed Ahmed</h4>
+                            <span>CEO At Company</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ts_box">
+                    <p>
+                        Great experience with excellent support
+                        and clean modern design.
+                    </p>
+                    <div class="person_info">
+                        <img src="imgs/avatar_1.png" alt="">
+                        <div class="text">
+                            <h4>John Doe</h4>
+                            <span>UI/UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ts_box">
+                    <p>
+                        Fast delivery and high quality services.
+                        Highly recommended.
+                    </p>
+                    <div class="person_info">
+                        <img src="imgs/avatar_1.png" alt="">
+                        <div class="text">
+                            <h4>John Smith</h4>
+                            <span>Marketing Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- End Testimonials -->
+<!-- Staet Contact Us -->
+    <div class="contact" id="contact">
+        <div class="overlay"></div>
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form action="">
+                <div class="left">
+                    <input type="text" placeholder="Your Name" name="username">
+                    <input type="text" placeholder="Your Phone" name="phone">
+                    <input type="email" placeholder="Your Email" name="email">
+                    <input type="text" placeholder="Subject" name="subject">
+                </div>
+                <div class="right">
+                    <textarea name="message" placeholder="Your Message"></textarea>
+                    <input type="submit" value="send">
+                </div>
+            </form>
+        </div>
+    </div>
+<!-- End Contact Us -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer_content">
+                <div class="box">
+                    <h3>About Us</h3>
+                    <p>
+                        We are a creative team building modern web experiences with clean design and strong UX.
+                    </p>
+                </div>
+                <div class="box">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 All Rights Reserved | Made With ❤️
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="js/master.js"></script>
+</body>
+</html>
